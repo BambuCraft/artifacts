@@ -1,0 +1,8 @@
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>de.abq.partium</groupId>
+  <artifactId>partium-common-1.21.1-0.0.1-alpha</artifactId>
+  <version>2.3.2</version>
+  <dependencies>
+  </dependencies>
+</project>
